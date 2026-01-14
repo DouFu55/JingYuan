@@ -1,0 +1,1846 @@
+{
+    "Items": [
+        {
+            "name": "girls",
+            "path": "/Player/girls",
+            "tag": "Untagged",
+            "layer": "Default",
+            "active": true,
+            "position": {
+                "x": -15.990257263183594,
+                "y": 3.6112477779388429,
+                "z": 35.404571533203128
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 126.1099624633789,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "components": [
+                {
+                    "type": "PlayerController",
+                    "properties": [
+                        {
+                            "key": "speed",
+                            "value": "1"
+                        },
+                        {
+                            "key": "sprintSpeed",
+                            "value": "10"
+                        },
+                        {
+                            "key": "gravity",
+                            "value": "8"
+                        },
+                        {
+                            "key": "mousespeed",
+                            "value": "3"
+                        },
+                        {
+                            "key": "minmouseY",
+                            "value": "-70"
+                        },
+                        {
+                            "key": "maxmouseY",
+                            "value": "70"
+                        },
+                        {
+                            "key": "agretctCamera",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "footstepAudioSource",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "sprintAudioSource",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "crouchAudioSource",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "footstepClips",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "sprintClips",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "crouchClips",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "footstepInterval",
+                            "value": "0.5"
+                        },
+                        {
+                            "key": "sprintInterval",
+                            "value": "0.35"
+                        },
+                        {
+                            "key": "crouchInterval",
+                            "value": "0.7"
+                        },
+                        {
+                            "key": "stamina",
+                            "value": "1000"
+                        },
+                        {
+                            "key": "maxStamina",
+                            "value": "1000"
+                        },
+                        {
+                            "key": "staminaDrainRate",
+                            "value": "15"
+                        },
+                        {
+                            "key": "staminaRecoveryRate",
+                            "value": "10"
+                        },
+                        {
+                            "key": "staminaRecoveryThreshold",
+                            "value": "50"
+                        },
+                        {
+                            "key": "staminaSlider",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "staminaText",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "staminaChangeSpeed",
+                            "value": "2"
+                        },
+                        {
+                            "key": "staminaDisplayDelay",
+                            "value": "1.5"
+                        },
+                        {
+                            "key": "staminaFullHideDelay",
+                            "value": "2"
+                        },
+                        {
+                            "key": "animator",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "walkAnimParam",
+                            "value": "IsWalking"
+                        },
+                        {
+                            "key": "sprintAnimParam",
+                            "value": "IsSprinting"
+                        },
+                        {
+                            "key": "crouchAnimParam",
+                            "value": "IsCrouching"
+                        },
+                        {
+                            "key": "canCrouch",
+                            "value": "True"
+                        },
+                        {
+                            "key": "crouchSpeed",
+                            "value": "0.6"
+                        },
+                        {
+                            "key": "crouchKey",
+                            "value": "C"
+                        },
+                        {
+                            "key": "hideWhenCrouching",
+                            "value": "True"
+                        },
+                        {
+                            "key": "playerRenderers",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "crouchStaminaDrainRate",
+                            "value": "5"
+                        },
+                        {
+                            "key": "crouchConsumesStamina",
+                            "value": "True"
+                        },
+                        {
+                            "key": "crouchCameraHeight",
+                            "value": "0.5"
+                        }
+                    ]
+                },
+                {
+                    "type": "CharacterController",
+                    "properties": [
+                        {
+                            "key": "velocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "isGrounded",
+                            "value": "True"
+                        },
+                        {
+                            "key": "collisionFlags",
+                            "value": "Below"
+                        },
+                        {
+                            "key": "radius",
+                            "value": "0.3"
+                        },
+                        {
+                            "key": "height",
+                            "value": "1.7"
+                        },
+                        {
+                            "key": "center",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "slopeLimit",
+                            "value": "45"
+                        },
+                        {
+                            "key": "stepOffset",
+                            "value": "0.3"
+                        },
+                        {
+                            "key": "skinWidth",
+                            "value": "0.08"
+                        },
+                        {
+                            "key": "minMoveDistance",
+                            "value": "0.001"
+                        },
+                        {
+                            "key": "detectCollisions",
+                            "value": "True"
+                        },
+                        {
+                            "key": "enableOverlapRecovery",
+                            "value": "True"
+                        }
+                    ]
+                },
+                {
+                    "type": "Animator",
+                    "properties": [
+                        {
+                            "key": "isOptimizable",
+                            "value": "True"
+                        },
+                        {
+                            "key": "isHuman",
+                            "value": "True"
+                        },
+                        {
+                            "key": "hasRootMotion",
+                            "value": "False"
+                        },
+                        {
+                            "key": "humanScale",
+                            "value": "0.00956718"
+                        },
+                        {
+                            "key": "isInitialized",
+                            "value": "True"
+                        },
+                        {
+                            "key": "deltaPosition",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "deltaRotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "velocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "angularVelocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "rootPosition",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "rootRotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "applyRootMotion",
+                            "value": "False"
+                        },
+                        {
+                            "key": "linearVelocityBlending",
+                            "value": "False"
+                        },
+                        {
+                            "key": "animatePhysics",
+                            "value": "False"
+                        },
+                        {
+                            "key": "updateMode",
+                            "value": "Normal"
+                        },
+                        {
+                            "key": "hasTransformHierarchy",
+                            "value": "True"
+                        },
+                        {
+                            "key": "gravityWeight",
+                            "value": "0"
+                        },
+                        {
+                            "key": "bodyPosition",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "bodyRotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "stabilizeFeet",
+                            "value": "False"
+                        },
+                        {
+                            "key": "layerCount",
+                            "value": "2"
+                        },
+                        {
+                            "key": "parameters",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "parameterCount",
+                            "value": "2"
+                        },
+                        {
+                            "key": "feetPivotActive",
+                            "value": "1"
+                        },
+                        {
+                            "key": "pivotWeight",
+                            "value": "0.5"
+                        },
+                        {
+                            "key": "pivotPosition",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "isMatchingTarget",
+                            "value": "False"
+                        },
+                        {
+                            "key": "speed",
+                            "value": "1"
+                        },
+                        {
+                            "key": "targetPosition",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "targetRotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "avatarRoot",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "cullingMode",
+                            "value": "AlwaysAnimate"
+                        },
+                        {
+                            "key": "playbackTime",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "recorderStartTime",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "recorderStopTime",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "recorderMode",
+                            "value": "Offline"
+                        },
+                        {
+                            "key": "runtimeAnimatorController",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "hasBoundPlayables",
+                            "value": "True"
+                        },
+                        {
+                            "key": "avatar",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "playableGraph",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "layersAffectMassCenter",
+                            "value": "False"
+                        },
+                        {
+                            "key": "leftFeetBottomHeight",
+                            "value": "0.001072045"
+                        },
+                        {
+                            "key": "rightFeetBottomHeight",
+                            "value": "0.001072047"
+                        },
+                        {
+                            "key": "logWarnings",
+                            "value": "True"
+                        },
+                        {
+                            "key": "fireEvents",
+                            "value": "True"
+                        },
+                        {
+                            "key": "keepAnimatorControllerStateOnDisable",
+                            "value": "False"
+                        },
+                        {
+                            "key": "keepAnimatorStateOnDisable",
+                            "value": "False"
+                        },
+                        {
+                            "key": "writeDefaultValuesOnDisable",
+                            "value": "False"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Door07a (7)",
+            "path": "/SchoolScene/Interior/Doors/Door07a (7)",
+            "tag": "Untagged",
+            "layer": "Default",
+            "active": true,
+            "position": {
+                "x": -12.566337585449219,
+                "y": 3.5869998931884767,
+                "z": 33.49040985107422
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "components": [
+                {
+                    "type": "MeshFilter",
+                    "properties": [
+                        {
+                            "key": "sharedMesh",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "mesh",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                },
+                {
+                    "type": "MeshRenderer",
+                    "properties": [
+                        {
+                            "key": "additionalVertexStreams",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "enlightenVertexStream",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "subMeshStartIndex",
+                            "value": "0"
+                        },
+                        {
+                            "key": "scaleInLightmap",
+                            "value": "1"
+                        },
+                        {
+                            "key": "receiveGI",
+                            "value": "Lightmaps"
+                        },
+                        {
+                            "key": "stitchLightmapSeams",
+                            "value": "False"
+                        }
+                    ]
+                },
+                {
+                    "type": "MeshCollider",
+                    "properties": [
+                        {
+                            "key": "sharedMesh",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "convex",
+                            "value": "False"
+                        },
+                        {
+                            "key": "cookingOptions",
+                            "value": "CookForFasterSimulation, EnableMeshCleaning, WeldColocatedVertices, UseFastMidphase"
+                        },
+                        {
+                            "key": "smoothSphereCollisions",
+                            "value": "True"
+                        },
+                        {
+                            "key": "skinWidth",
+                            "value": "0"
+                        },
+                        {
+                            "key": "inflateMesh",
+                            "value": "False"
+                        }
+                    ]
+                },
+                {
+                    "type": "BoxCollider",
+                    "properties": [
+                        {
+                            "key": "center",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "size",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "extents",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Point light1",
+            "path": "/SchoolScene/NightLightsInterior/Lights/LightLum01_011On/Point light1",
+            "tag": "Untagged",
+            "layer": "Default",
+            "active": true,
+            "position": {
+                "x": -13.122007369995118,
+                "y": 6.221256256103516,
+                "z": 35.520111083984378
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 89.99996948242188,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "components": [
+                {
+                    "type": "Light",
+                    "properties": [
+                        {
+                            "key": "type",
+                            "value": "Point"
+                        },
+                        {
+                            "key": "shape",
+                            "value": "Cone"
+                        },
+                        {
+                            "key": "spotAngle",
+                            "value": "30"
+                        },
+                        {
+                            "key": "innerSpotAngle",
+                            "value": "21.80208"
+                        },
+                        {
+                            "key": "color",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "colorTemperature",
+                            "value": "6570"
+                        },
+                        {
+                            "key": "useColorTemperature",
+                            "value": "False"
+                        },
+                        {
+                            "key": "intensity",
+                            "value": "1.6"
+                        },
+                        {
+                            "key": "bounceIntensity",
+                            "value": "1.2"
+                        },
+                        {
+                            "key": "useBoundingSphereOverride",
+                            "value": "False"
+                        },
+                        {
+                            "key": "boundingSphereOverride",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "useViewFrustumForShadowCasterCull",
+                            "value": "True"
+                        },
+                        {
+                            "key": "shadowCustomResolution",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "shadowBias",
+                            "value": "0.05"
+                        },
+                        {
+                            "key": "shadowNormalBias",
+                            "value": "0.4"
+                        },
+                        {
+                            "key": "shadowNearPlane",
+                            "value": "0.2"
+                        },
+                        {
+                            "key": "useShadowMatrixOverride",
+                            "value": "False"
+                        },
+                        {
+                            "key": "shadowMatrixOverride",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "range",
+                            "value": "4"
+                        },
+                        {
+                            "key": "dilatedRange",
+                            "value": "4"
+                        },
+                        {
+                            "key": "flare",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "bakingOutput",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "cullingMask",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "renderingLayerMask",
+                            "value": "1"
+                        },
+                        {
+                            "key": "lightShadowCasterMode",
+                            "value": "Default"
+                        },
+                        {
+                            "key": "shadowRadius",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowAngle",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadows",
+                            "value": "Soft"
+                        },
+                        {
+                            "key": "shadowStrength",
+                            "value": "1"
+                        },
+                        {
+                            "key": "shadowResolution",
+                            "value": "FromQualitySettings"
+                        },
+                        {
+                            "key": "shadowSoftness",
+                            "value": "4"
+                        },
+                        {
+                            "key": "shadowSoftnessFade",
+                            "value": "1"
+                        },
+                        {
+                            "key": "layerShadowCullDistances",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "cookieSize",
+                            "value": "10"
+                        },
+                        {
+                            "key": "cookie",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "renderMode",
+                            "value": "Auto"
+                        },
+                        {
+                            "key": "bakedIndex",
+                            "value": "0"
+                        },
+                        {
+                            "key": "areaSize",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "lightmapBakeType",
+                            "value": "Realtime"
+                        },
+                        {
+                            "key": "commandBufferCount",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowConstantBias",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowObjectSizeBias",
+                            "value": "0"
+                        },
+                        {
+                            "key": "attenuate",
+                            "value": "True"
+                        },
+                        {
+                            "key": "lightmappingMode",
+                            "value": "Realtime"
+                        },
+                        {
+                            "key": "isBaked",
+                            "value": "False"
+                        },
+                        {
+                            "key": "alreadyLightmapped",
+                            "value": "False"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Point light2",
+            "path": "/SchoolScene/NightLightsInterior/Lights/LightLum01_01On/Point light2",
+            "tag": "Untagged",
+            "layer": "Default",
+            "active": true,
+            "position": {
+                "x": -16.902008056640626,
+                "y": 6.221256256103516,
+                "z": 38.356109619140628
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 89.99996948242188,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "components": [
+                {
+                    "type": "Light",
+                    "properties": [
+                        {
+                            "key": "type",
+                            "value": "Point"
+                        },
+                        {
+                            "key": "shape",
+                            "value": "Cone"
+                        },
+                        {
+                            "key": "spotAngle",
+                            "value": "30"
+                        },
+                        {
+                            "key": "innerSpotAngle",
+                            "value": "21.80208"
+                        },
+                        {
+                            "key": "color",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "colorTemperature",
+                            "value": "6570"
+                        },
+                        {
+                            "key": "useColorTemperature",
+                            "value": "False"
+                        },
+                        {
+                            "key": "intensity",
+                            "value": "0.62"
+                        },
+                        {
+                            "key": "bounceIntensity",
+                            "value": "1.11"
+                        },
+                        {
+                            "key": "useBoundingSphereOverride",
+                            "value": "False"
+                        },
+                        {
+                            "key": "boundingSphereOverride",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "useViewFrustumForShadowCasterCull",
+                            "value": "True"
+                        },
+                        {
+                            "key": "shadowCustomResolution",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "shadowBias",
+                            "value": "0.05"
+                        },
+                        {
+                            "key": "shadowNormalBias",
+                            "value": "0.4"
+                        },
+                        {
+                            "key": "shadowNearPlane",
+                            "value": "0.2"
+                        },
+                        {
+                            "key": "useShadowMatrixOverride",
+                            "value": "False"
+                        },
+                        {
+                            "key": "shadowMatrixOverride",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "range",
+                            "value": "4"
+                        },
+                        {
+                            "key": "dilatedRange",
+                            "value": "4"
+                        },
+                        {
+                            "key": "flare",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "bakingOutput",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "cullingMask",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "renderingLayerMask",
+                            "value": "1"
+                        },
+                        {
+                            "key": "lightShadowCasterMode",
+                            "value": "Default"
+                        },
+                        {
+                            "key": "shadowRadius",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowAngle",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadows",
+                            "value": "Soft"
+                        },
+                        {
+                            "key": "shadowStrength",
+                            "value": "1"
+                        },
+                        {
+                            "key": "shadowResolution",
+                            "value": "FromQualitySettings"
+                        },
+                        {
+                            "key": "shadowSoftness",
+                            "value": "4"
+                        },
+                        {
+                            "key": "shadowSoftnessFade",
+                            "value": "1"
+                        },
+                        {
+                            "key": "layerShadowCullDistances",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "cookieSize",
+                            "value": "10"
+                        },
+                        {
+                            "key": "cookie",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "renderMode",
+                            "value": "Auto"
+                        },
+                        {
+                            "key": "bakedIndex",
+                            "value": "0"
+                        },
+                        {
+                            "key": "areaSize",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "lightmapBakeType",
+                            "value": "Realtime"
+                        },
+                        {
+                            "key": "commandBufferCount",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowConstantBias",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowObjectSizeBias",
+                            "value": "0"
+                        },
+                        {
+                            "key": "attenuate",
+                            "value": "True"
+                        },
+                        {
+                            "key": "lightmappingMode",
+                            "value": "Realtime"
+                        },
+                        {
+                            "key": "isBaked",
+                            "value": "False"
+                        },
+                        {
+                            "key": "alreadyLightmapped",
+                            "value": "False"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Point light3",
+            "path": "/SchoolScene/NightLightsInterior/Lights/LightLum01_01On/Point light3",
+            "tag": "Untagged",
+            "layer": "Default",
+            "active": true,
+            "position": {
+                "x": -20.97400665283203,
+                "y": 6.221256256103516,
+                "z": 35.52000045776367
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 89.99996948242188,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "components": [
+                {
+                    "type": "Light",
+                    "properties": [
+                        {
+                            "key": "type",
+                            "value": "Point"
+                        },
+                        {
+                            "key": "shape",
+                            "value": "Cone"
+                        },
+                        {
+                            "key": "spotAngle",
+                            "value": "30"
+                        },
+                        {
+                            "key": "innerSpotAngle",
+                            "value": "21.80208"
+                        },
+                        {
+                            "key": "color",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "colorTemperature",
+                            "value": "6570"
+                        },
+                        {
+                            "key": "useColorTemperature",
+                            "value": "False"
+                        },
+                        {
+                            "key": "intensity",
+                            "value": "1.6"
+                        },
+                        {
+                            "key": "bounceIntensity",
+                            "value": "1.2"
+                        },
+                        {
+                            "key": "useBoundingSphereOverride",
+                            "value": "False"
+                        },
+                        {
+                            "key": "boundingSphereOverride",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "useViewFrustumForShadowCasterCull",
+                            "value": "True"
+                        },
+                        {
+                            "key": "shadowCustomResolution",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "shadowBias",
+                            "value": "0.05"
+                        },
+                        {
+                            "key": "shadowNormalBias",
+                            "value": "0.4"
+                        },
+                        {
+                            "key": "shadowNearPlane",
+                            "value": "0.2"
+                        },
+                        {
+                            "key": "useShadowMatrixOverride",
+                            "value": "False"
+                        },
+                        {
+                            "key": "shadowMatrixOverride",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "range",
+                            "value": "4"
+                        },
+                        {
+                            "key": "dilatedRange",
+                            "value": "4"
+                        },
+                        {
+                            "key": "flare",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "bakingOutput",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "cullingMask",
+                            "value": "-1"
+                        },
+                        {
+                            "key": "renderingLayerMask",
+                            "value": "1"
+                        },
+                        {
+                            "key": "lightShadowCasterMode",
+                            "value": "Default"
+                        },
+                        {
+                            "key": "shadowRadius",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowAngle",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadows",
+                            "value": "Soft"
+                        },
+                        {
+                            "key": "shadowStrength",
+                            "value": "1"
+                        },
+                        {
+                            "key": "shadowResolution",
+                            "value": "FromQualitySettings"
+                        },
+                        {
+                            "key": "shadowSoftness",
+                            "value": "4"
+                        },
+                        {
+                            "key": "shadowSoftnessFade",
+                            "value": "1"
+                        },
+                        {
+                            "key": "layerShadowCullDistances",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "cookieSize",
+                            "value": "10"
+                        },
+                        {
+                            "key": "cookie",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "renderMode",
+                            "value": "Auto"
+                        },
+                        {
+                            "key": "bakedIndex",
+                            "value": "0"
+                        },
+                        {
+                            "key": "areaSize",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "lightmapBakeType",
+                            "value": "Realtime"
+                        },
+                        {
+                            "key": "commandBufferCount",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowConstantBias",
+                            "value": "0"
+                        },
+                        {
+                            "key": "shadowObjectSizeBias",
+                            "value": "0"
+                        },
+                        {
+                            "key": "attenuate",
+                            "value": "True"
+                        },
+                        {
+                            "key": "lightmappingMode",
+                            "value": "Realtime"
+                        },
+                        {
+                            "key": "isBaked",
+                            "value": "False"
+                        },
+                        {
+                            "key": "alreadyLightmapped",
+                            "value": "False"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "EaselL",
+            "path": "/EaselL",
+            "tag": "PropDrag",
+            "layer": "Default",
+            "active": true,
+            "position": {
+                "x": -15.729409217834473,
+                "y": 3.9712462425231935,
+                "z": 34.546871185302737
+            },
+            "rotation": {
+                "x": 0.0007336798007600009,
+                "y": 81.55978393554688,
+                "z": 0.00168628990650177
+            },
+            "scale": {
+                "x": 1.0000017881393433,
+                "y": 1.0,
+                "z": 1.0000017881393433
+            },
+            "components": [
+                {
+                    "type": "BoxCollider",
+                    "properties": [
+                        {
+                            "key": "center",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "size",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "extents",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                },
+                {
+                    "type": "DragManager",
+                    "properties": [
+                        {
+                            "key": "IsDrag",
+                            "value": "True"
+                        },
+                        {
+                            "key": "PickupPrompt",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "PickupMaterial",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "PropMaterial",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "DragPosition",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                },
+                {
+                    "type": "Rigidbody",
+                    "properties": [
+                        {
+                            "key": "velocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "angularVelocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "drag",
+                            "value": "0"
+                        },
+                        {
+                            "key": "angularDrag",
+                            "value": "0.05"
+                        },
+                        {
+                            "key": "mass",
+                            "value": "1"
+                        },
+                        {
+                            "key": "useGravity",
+                            "value": "True"
+                        },
+                        {
+                            "key": "maxDepenetrationVelocity",
+                            "value": "10"
+                        },
+                        {
+                            "key": "isKinematic",
+                            "value": "False"
+                        },
+                        {
+                            "key": "freezeRotation",
+                            "value": "False"
+                        },
+                        {
+                            "key": "constraints",
+                            "value": "None"
+                        },
+                        {
+                            "key": "collisionDetectionMode",
+                            "value": "Discrete"
+                        },
+                        {
+                            "key": "automaticCenterOfMass",
+                            "value": "True"
+                        },
+                        {
+                            "key": "centerOfMass",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "worldCenterOfMass",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "automaticInertiaTensor",
+                            "value": "True"
+                        },
+                        {
+                            "key": "inertiaTensorRotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "inertiaTensor",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "detectCollisions",
+                            "value": "True"
+                        },
+                        {
+                            "key": "position",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "rotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "interpolation",
+                            "value": "None"
+                        },
+                        {
+                            "key": "solverIterations",
+                            "value": "6"
+                        },
+                        {
+                            "key": "sleepThreshold",
+                            "value": "0.005"
+                        },
+                        {
+                            "key": "maxAngularVelocity",
+                            "value": "7"
+                        },
+                        {
+                            "key": "maxLinearVelocity",
+                            "value": "1E+16"
+                        },
+                        {
+                            "key": "solverVelocityIterations",
+                            "value": "1"
+                        },
+                        {
+                            "key": "excludeLayers",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "includeLayers",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "sleepVelocity",
+                            "value": "0"
+                        },
+                        {
+                            "key": "sleepAngularVelocity",
+                            "value": "0"
+                        },
+                        {
+                            "key": "useConeFriction",
+                            "value": "False"
+                        },
+                        {
+                            "key": "solverIterationCount",
+                            "value": "6"
+                        },
+                        {
+                            "key": "solverVelocityIterationCount",
+                            "value": "1"
+                        }
+                    ]
+                },
+                {
+                    "type": "BoxCollider",
+                    "properties": [
+                        {
+                            "key": "center",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "size",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "extents",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "EaselM",
+            "path": "/EaselM",
+            "tag": "PropDrag",
+            "layer": "Default",
+            "active": true,
+            "position": {
+                "x": -22.232223510742189,
+                "y": 3.9712493419647219,
+                "z": 36.42818832397461
+            },
+            "rotation": {
+                "x": 0.0008226562640629709,
+                "y": 199.9097900390625,
+                "z": 0.001846460858359933
+            },
+            "scale": {
+                "x": 1.0000022649765015,
+                "y": 1.0,
+                "z": 1.0000022649765015
+            },
+            "components": [
+                {
+                    "type": "BoxCollider",
+                    "properties": [
+                        {
+                            "key": "center",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "size",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "extents",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                },
+                {
+                    "type": "DragManager",
+                    "properties": [
+                        {
+                            "key": "IsDrag",
+                            "value": "False"
+                        },
+                        {
+                            "key": "PickupPrompt",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "PickupMaterial",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "PropMaterial",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "DragPosition",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                },
+                {
+                    "type": "Rigidbody",
+                    "properties": [
+                        {
+                            "key": "velocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "angularVelocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "drag",
+                            "value": "0"
+                        },
+                        {
+                            "key": "angularDrag",
+                            "value": "0.05"
+                        },
+                        {
+                            "key": "mass",
+                            "value": "1"
+                        },
+                        {
+                            "key": "useGravity",
+                            "value": "True"
+                        },
+                        {
+                            "key": "maxDepenetrationVelocity",
+                            "value": "10"
+                        },
+                        {
+                            "key": "isKinematic",
+                            "value": "False"
+                        },
+                        {
+                            "key": "freezeRotation",
+                            "value": "False"
+                        },
+                        {
+                            "key": "constraints",
+                            "value": "None"
+                        },
+                        {
+                            "key": "collisionDetectionMode",
+                            "value": "Discrete"
+                        },
+                        {
+                            "key": "automaticCenterOfMass",
+                            "value": "True"
+                        },
+                        {
+                            "key": "centerOfMass",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "worldCenterOfMass",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "automaticInertiaTensor",
+                            "value": "True"
+                        },
+                        {
+                            "key": "inertiaTensorRotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "inertiaTensor",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "detectCollisions",
+                            "value": "True"
+                        },
+                        {
+                            "key": "position",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "rotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "interpolation",
+                            "value": "None"
+                        },
+                        {
+                            "key": "solverIterations",
+                            "value": "6"
+                        },
+                        {
+                            "key": "sleepThreshold",
+                            "value": "0.005"
+                        },
+                        {
+                            "key": "maxAngularVelocity",
+                            "value": "7"
+                        },
+                        {
+                            "key": "maxLinearVelocity",
+                            "value": "1E+16"
+                        },
+                        {
+                            "key": "solverVelocityIterations",
+                            "value": "1"
+                        },
+                        {
+                            "key": "excludeLayers",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "includeLayers",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "sleepVelocity",
+                            "value": "0"
+                        },
+                        {
+                            "key": "sleepAngularVelocity",
+                            "value": "0"
+                        },
+                        {
+                            "key": "useConeFriction",
+                            "value": "False"
+                        },
+                        {
+                            "key": "solverIterationCount",
+                            "value": "6"
+                        },
+                        {
+                            "key": "solverVelocityIterationCount",
+                            "value": "1"
+                        }
+                    ]
+                },
+                {
+                    "type": "BoxCollider",
+                    "properties": [
+                        {
+                            "key": "center",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "size",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "extents",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "EaselR",
+            "path": "/EaselR",
+            "tag": "PropDrag",
+            "layer": "Default",
+            "active": true,
+            "position": {
+                "x": -16.374055862426759,
+                "y": 3.971252202987671,
+                "z": 39.06877517700195
+            },
+            "rotation": {
+                "x": 0.00007850174733903259,
+                "y": 273.5587463378906,
+                "z": -0.00024135455896612257
+            },
+            "scale": {
+                "x": 1.000000238418579,
+                "y": 1.0,
+                "z": 1.000000238418579
+            },
+            "components": [
+                {
+                    "type": "BoxCollider",
+                    "properties": [
+                        {
+                            "key": "center",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "size",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "extents",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                },
+                {
+                    "type": "DragManager",
+                    "properties": [
+                        {
+                            "key": "IsDrag",
+                            "value": "False"
+                        },
+                        {
+                            "key": "PickupPrompt",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "PickupMaterial",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "PropMaterial",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "DragPosition",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                },
+                {
+                    "type": "Rigidbody",
+                    "properties": [
+                        {
+                            "key": "velocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "angularVelocity",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "drag",
+                            "value": "0"
+                        },
+                        {
+                            "key": "angularDrag",
+                            "value": "0.05"
+                        },
+                        {
+                            "key": "mass",
+                            "value": "1"
+                        },
+                        {
+                            "key": "useGravity",
+                            "value": "True"
+                        },
+                        {
+                            "key": "maxDepenetrationVelocity",
+                            "value": "10"
+                        },
+                        {
+                            "key": "isKinematic",
+                            "value": "False"
+                        },
+                        {
+                            "key": "freezeRotation",
+                            "value": "False"
+                        },
+                        {
+                            "key": "constraints",
+                            "value": "None"
+                        },
+                        {
+                            "key": "collisionDetectionMode",
+                            "value": "Discrete"
+                        },
+                        {
+                            "key": "automaticCenterOfMass",
+                            "value": "True"
+                        },
+                        {
+                            "key": "centerOfMass",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "worldCenterOfMass",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "automaticInertiaTensor",
+                            "value": "True"
+                        },
+                        {
+                            "key": "inertiaTensorRotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "inertiaTensor",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "detectCollisions",
+                            "value": "True"
+                        },
+                        {
+                            "key": "position",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "rotation",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "interpolation",
+                            "value": "None"
+                        },
+                        {
+                            "key": "solverIterations",
+                            "value": "6"
+                        },
+                        {
+                            "key": "sleepThreshold",
+                            "value": "0.005"
+                        },
+                        {
+                            "key": "maxAngularVelocity",
+                            "value": "7"
+                        },
+                        {
+                            "key": "maxLinearVelocity",
+                            "value": "1E+16"
+                        },
+                        {
+                            "key": "solverVelocityIterations",
+                            "value": "1"
+                        },
+                        {
+                            "key": "excludeLayers",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "includeLayers",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "sleepVelocity",
+                            "value": "0"
+                        },
+                        {
+                            "key": "sleepAngularVelocity",
+                            "value": "0"
+                        },
+                        {
+                            "key": "useConeFriction",
+                            "value": "False"
+                        },
+                        {
+                            "key": "solverIterationCount",
+                            "value": "6"
+                        },
+                        {
+                            "key": "solverVelocityIterationCount",
+                            "value": "1"
+                        }
+                    ]
+                },
+                {
+                    "type": "BoxCollider",
+                    "properties": [
+                        {
+                            "key": "center",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "size",
+                            "value": "SKIPPED (Reference)"
+                        },
+                        {
+                            "key": "extents",
+                            "value": "SKIPPED (Reference)"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

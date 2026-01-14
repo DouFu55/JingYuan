@@ -1,0 +1,27 @@
+{
+    "sceneName": "SchoolSceneNight",
+    "gameObjects": [
+        {
+            "instanceID": 45746,
+            "name": "girls",
+            "tag": "Untagged",
+            "position": {
+                "x": -31.50341033935547,
+                "y": -0.45000016689300539,
+                "z": -33.23322296142578
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 14.659733772277832,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "active": true,
+            "parentID": 42338
+        }
+    ]
+}
