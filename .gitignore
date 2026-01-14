@@ -9,7 +9,7 @@ Builds/
 DerivedDataCache/
 *.pidb.meta
 *.pdb.meta
-# 新增：忽略Assets/Artwork文件夹（网盘单独传）
+# 忽略Assets/Artwork文件夹（网盘单独传）
 Assets/Artwork/
 
 # 构建产物
